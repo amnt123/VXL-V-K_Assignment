@@ -1,7 +1,6 @@
 /build/
-/build-ide/
-/Debug/
-/Release/
+Debug/
+Release/
 .metadata/
 *.o
 *.d
@@ -9,3 +8,7 @@
 *.map
 *.su
 __pycache__/
+*.launch
+Thumbs.db
+Desktop.ini
+.DS_Store
