@@ -1,0 +1,4 @@
+../Application/User/Core/global.c:6:6:global_init	1
+../Application/User/Core/global.c:10:6:phase_set	1
+../Application/User/Core/global.c:14:10:phase_ticks	4
+../Application/User/Core/global.c:20:6:durations_valid	8

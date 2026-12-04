@@ -1,0 +1,6 @@
+../Application/User/Core/software_timer.c:8:6:tick_reached	1
+../Application/User/Core/software_timer.c:11:6:timer_start	1
+../Application/User/Core/software_timer.c:16:6:timer_cancel	1
+../Application/User/Core/software_timer.c:17:6:timer_update	3
+../Application/User/Core/software_timer.c:20:6:timer_expired	3
+../Application/User/Core/software_timer.c:21:10:timer_left	3

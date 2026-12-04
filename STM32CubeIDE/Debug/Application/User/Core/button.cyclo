@@ -1,0 +1,4 @@
+../Application/User/Core/button.c:9:6:button_init	2
+../Application/User/Core/button.c:13:6:button_sample	8
+../Application/User/Core/button.c:34:9:button_take	1
+../Application/User/Core/button.c:39:6:button_clear	1

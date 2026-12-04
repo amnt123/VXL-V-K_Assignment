@@ -1,0 +1,11 @@
+../Application/User/Core/board_stm32.c:18:10:board_irq_save	1
+../Application/User/Core/board_stm32.c:23:6:board_irq_restore	1
+../Application/User/Core/board_stm32.c:24:9:board_raw_buttons	3
+../Application/User/Core/board_stm32.c:31:9:board_buttons	1
+../Application/User/Core/board_stm32.c:32:6:board_lamps	1
+../Application/User/Core/board_stm32.c:38:6:board_led	2
+../Application/User/Core/board_stm32.c:42:6:board_i2c_write	1
+../Application/User/Core/board_stm32.c:46:6:board_i2c_read	1
+../Application/User/Core/board_stm32.c:50:6:board_i2c_probe	1
+../Application/User/Core/board_stm32.c:53:6:HAL_TIM_PeriodElapsedCallback	2
+../Application/User/Core/board_stm32.c:56:6:board_start_application	5

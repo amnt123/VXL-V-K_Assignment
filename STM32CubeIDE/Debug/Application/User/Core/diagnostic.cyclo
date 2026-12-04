@@ -1,0 +1,5 @@
+../Application/User/Core/diagnostic.c:9:13:scan_one	5
+../Application/User/Core/diagnostic.c:17:13:pattern	4
+../Application/User/Core/diagnostic.c:24:13:toggle_pa5	1
+../Application/User/Core/diagnostic.c:25:13:toggle_pc9	1
+../Application/User/Core/diagnostic.c:26:6:diagnostic_start	5

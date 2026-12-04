@@ -1,0 +1,7 @@
+../Application/User/Core/dht20.c:16:16:crc8	4
+../Application/User/Core/dht20.c:25:6:dht20_decode	3
+../Application/User/Core/dht20.c:34:9:dht20_latest	1
+../Application/User/Core/dht20.c:36:13:later	1
+../Application/User/Core/dht20.c:40:13:fail	1
+../Application/User/Core/dht20.c:46:6:dht20_init	1
+../Application/User/Core/dht20.c:53:6:dht20_service	21

@@ -1,0 +1,4 @@
+../Application/User/Core/app.c:16:13:sample_inputs	1
+../Application/User/Core/app.c:20:13:boot_light_off	1
+../Application/User/Core/app.c:22:6:app_enter	4
+../Application/User/Core/app.c:41:6:app_start	6

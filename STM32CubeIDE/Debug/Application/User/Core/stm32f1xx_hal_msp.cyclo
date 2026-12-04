@@ -1,0 +1,5 @@
+C:/Users/DELL/Downloads/Study/CO3009/Core/Src/stm32f1xx_hal_msp.c:62:6:HAL_MspInit	1
+C:/Users/DELL/Downloads/Study/CO3009/Core/Src/stm32f1xx_hal_msp.c:89:6:HAL_I2C_MspInit	2
+C:/Users/DELL/Downloads/Study/CO3009/Core/Src/stm32f1xx_hal_msp.c:126:6:HAL_I2C_MspDeInit	2
+C:/Users/DELL/Downloads/Study/CO3009/Core/Src/stm32f1xx_hal_msp.c:157:6:HAL_TIM_Base_MspInit	2
+C:/Users/DELL/Downloads/Study/CO3009/Core/Src/stm32f1xx_hal_msp.c:183:6:HAL_TIM_Base_MspDeInit	2

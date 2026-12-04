@@ -1,0 +1,4 @@
+../Application/User/Core/traffic_light.c:20:20:pair_for	2
+../Application/User/Core/traffic_light.c:23:6:traffic_apply	1
+../Application/User/Core/traffic_light.c:27:6:traffic_symbols	1
+../Application/User/Core/traffic_light.c:32:7:traffic_next	3
